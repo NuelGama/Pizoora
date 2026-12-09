@@ -1,5 +1,8 @@
 # Maiver’s Pizzaria — prévia do site
 
+**Versão:** `v0.1.0-preview`
+
+
 Prévia responsiva do site institucional da Maiver’s Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
 
 ## Recursos
