@@ -1,6 +1,6 @@
 # Maiver’s Pizzaria — prévia do site
 
-**Versão:** `v0.1.0-preview`
+**Versão:** `v0.2.0-preview`
 
 
 Prévia responsiva do site institucional da Maiver’s Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
@@ -8,9 +8,10 @@ Prévia responsiva do site institucional da Maiver’s Pizzaria, em Saquarema, R
 ## Recursos
 
 - Página inicial com animações e layout responsivo.
-- Cards de produtos com tamanhos, preços iniciais e sabores consultados no cardápio online.
+- Seleção de sabores e tamanhos para pizzas e combos sem sair da prévia.
+- Carrinho local com quantidades, subtotal e pedido preparado para confirmação pelo WhatsApp.
 - Filtros e busca no cardápio.
-- Atalhos para pedidos, WhatsApp, Instagram e localização.
+- Atalhos para WhatsApp, Instagram e localização.
 
 ## Tecnologias
 
@@ -37,3 +38,6 @@ Acesse `http://localhost:8080`.
 
 - [Cardápio online](https://menu.brendi.com.br/maivers-pizzaria-delivery)
 - [Instagram](https://www.instagram.com/maiverspizzaria/)
+
+O carrinho é uma prévia funcional: ele prepara a mensagem do pedido no WhatsApp, onde a pizzaria confirma disponibilidade, entrega e valor final.
+

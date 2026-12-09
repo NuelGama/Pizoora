@@ -1309,3 +1309,38 @@ body { font-size: 16px; }
   .product-size-choice { min-height: 93px; padding: 9px 7px; }
 }
 
+.cart-trigger { cursor: pointer; color: var(--bright); }
+.cart-trigger:focus-visible,.flavor-chip:focus-visible,.cart-row-controls button:focus-visible { outline: 2px solid var(--bright); outline-offset: 3px; }
+.product-choice-fields { display: grid; gap: 12px; margin-bottom: 15px; }
+.pizza-flavor-choice,.combo-pizza-choice { min-width: 0; margin: 0; padding: 13px; border: 1px solid rgba(245,241,232,.13); border-radius: 12px; background: #1c1c19; }
+.pizza-flavor-choice h3 { margin: 0 0 10px; color: #eee9dc; font-size: 13px; }
+.combo-pizza-choice legend { padding: 0 5px; color: var(--bright); font-size: 13px; font-weight: 700; }
+.combo-pizza-choice>p { margin: 0 0 9px; color: #c3b6a5; font-size: 11px; }
+.flavor-picker { display: grid; gap: 10px; }
+.flavor-group-select { width: 100%; min-height: 42px; padding: 0 11px; border: 1px solid rgba(245,241,232,.16); border-radius: 8px; background: #29251f; color: var(--cream); font: inherit; font-size: 12px; }
+.flavor-chips { display: flex; flex-wrap: wrap; gap: 7px; }
+.flavor-chip { min-height: 38px; padding: 8px 12px; border: 1px solid rgba(245,241,232,.16); border-radius: 999px; background: #29251f; color: #eee9dc; font: inherit; font-size: 12px; line-height: 1.25; cursor: pointer; transition: background .18s ease, border-color .18s ease, opacity .18s ease; }
+.flavor-chip[aria-pressed="true"] { border-color: var(--bright); background: rgba(212,175,55,.2); color: #fff1b8; }
+.flavor-chip:disabled { opacity: .42; cursor: not-allowed; }
+.flavor-selection-status { margin: 0; color: #a99f8f; font-size: 10px; }
+.product-detail-actions .button { width: 100%; font: inherit; font-size: 13px; cursor: pointer; }
+.product-detail-actions .button:disabled { border-color: rgba(245,241,232,.12); background: #514b3e; color: #d0c9ba; cursor: not-allowed; }
+.cart-dialog { display: none; }
+.cart-dialog[open] { display: block; }
+.cart-dialog .cart-drawer { min-height: 100%; }
+.cart-empty .button { margin-top: 13px; }
+.cart-row { grid-template-columns: minmax(0,1fr) auto; gap: 10px; }
+.cart-row p { white-space: pre-line; }
+.cart-row-controls { display: flex; flex-wrap: wrap; gap: 7px; }
+.cart-row-controls button { min-width: 33px; min-height: 30px; padding: 4px 8px; border: 1px solid rgba(245,241,232,.15); border-radius: 7px; background: #29251f; color: var(--cream); font: inherit; font-size: 11px; cursor: pointer; }
+.cart-row-controls button[data-cart-action="remove"] { color: #e2a496; }
+.cart-empty[hidden],.cart-items[hidden],.cart-summary[hidden] { display: none; }
+.cart-live-region { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 640px) {
+  .product-choice-fields { gap: 10px; }
+  .pizza-flavor-choice,.combo-pizza-choice { padding: 11px; }
+  .flavor-chip { min-height: 40px; padding-inline: 11px; font-size: 12px; }
+  .cart-dialog { width: min(440px, 100vw); }
+}
+
+
