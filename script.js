@@ -126,7 +126,7 @@ products.forEach((card) => {
 
 const loadCart = () => {
   try {
-    const saved = JSON.parse(localStorage.getItem('pisoda-cart-v1') || '[]');
+    const saved = JSON.parse(localStorage.getItem('pizorra-cart-v1') || '[]');
     return Array.isArray(saved) ? saved.filter((item) => item && typeof item.id === 'string' && Number.isFinite(item.priceCents) && Number.isInteger(item.quantity) && item.quantity > 0) : [];
   } catch {
     return [];
@@ -139,7 +139,7 @@ let selectedFlavors = [];
 let comboSelections = [];
 
 function saveCart() {
-  try { localStorage.setItem('pisoda-cart-v1', JSON.stringify(cart)); } catch { /* O carrinho continua funcionando durante esta sessão. */ }
+  try { localStorage.setItem('pizorra-cart-v1', JSON.stringify(cart)); } catch { /* O carrinho continua funcionando durante esta sessão. */ }
 }
 
 function toCents(value) {
@@ -208,7 +208,7 @@ function updateAddButton() {
 
 function openProductDetails(card) {
   if (!productDialog || productDialog.open) return;
-  const title = card.querySelector('h3')?.textContent.trim() || 'Produto Pisoda';
+  const title = card.querySelector('h3')?.textContent.trim() || 'Produto Pizorra';
   const description = card.querySelector('.product-info>p')?.textContent.trim() || '';
   const image = card.querySelector('.product-photo img');
   const sizes = card.dataset.sizes ? JSON.parse(card.dataset.sizes) : [];
@@ -221,12 +221,12 @@ function openProductDetails(card) {
 
   dialogImage.src = image?.getAttribute('src') || '';
   dialogImage.alt = image?.alt || title;
-  dialogCategory.textContent = categoryNames[card.dataset.category] || 'Cardápio Pisoda';
+  dialogCategory.textContent = categoryNames[card.dataset.category] || 'Cardápio Pizorra';
   dialogTitle.textContent = title;
   dialogDescription.textContent = description;
   dialogNote.textContent = comboItems.length
     ? 'Escolha sabores sem sair desta página. O preço e a disponibilidade finais serão confirmados pelo WhatsApp.'
-    : 'O pedido será enviado à Pisoda pelo WhatsApp para confirmar disponibilidade e entrega.';
+    : 'O pedido será enviado à Pizorra pelo WhatsApp para confirmar disponibilidade e entrega.';
   dialogPrice.textContent = selectedSize ? `R$ ${selectedSize.price}` : initialPrice;
   choiceFields.replaceChildren();
 
@@ -399,7 +399,7 @@ function renderCart() {
 
   document.querySelector('#cart-subtotal').textContent = money(totalCents);
   const message = [
-    'Olá! Gostaria de confirmar este pedido da prévia da Pisoda Pizzaria:',
+    'Olá! Gostaria de confirmar este pedido da prévia da Pizorra Pizzaria:',
     ...cart.map((item) => `• ${item.quantity}x ${item.title} — ${money(item.priceCents * item.quantity)}\n  ${item.details.replaceAll('\n', '\n  ')}`),
     `Subtotal dos produtos: ${money(totalCents)}`,
     'Podem confirmar disponibilidade, valor final e entrega?'
