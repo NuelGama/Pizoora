@@ -1195,11 +1195,11 @@ body { font-size: 16px; }
   .product-meta { font-size: 8px; }
 }
 
-@keyframes pizorra-copy-frame-in {
+@keyframes pizoora-copy-frame-in {
   from { opacity: 0; filter: blur(4px); transform: translate3d(0, 32px, 0); }
   to { opacity: 1; filter: blur(0); transform: translate3d(0, 0, 0); }
 }
-@keyframes pizorra-pizza-frame-in {
+@keyframes pizoora-pizza-frame-in {
   from {
     opacity: .18;
     filter: blur(14px) saturate(1.2) contrast(1.04);
@@ -1211,29 +1211,29 @@ body { font-size: 16px; }
     transform: translate3d(0, 0, 0) scale(1);
   }
 }
-@keyframes pizorra-pizza-breathe {
+@keyframes pizoora-pizza-breathe {
   from { scale: 1; }
   to { scale: 1.04; }
 }
-@keyframes pizorra-stamp-frame-in {
+@keyframes pizoora-stamp-frame-in {
   from { opacity: 0; transform: rotate(-20deg) scale(.65); }
   to { opacity: 1; transform: rotate(-9deg) scale(1); }
 }
-@keyframes pizorra-stamp-float {
+@keyframes pizoora-stamp-float {
   from { translate: 0 0; }
   to { translate: 0 -7px; }
 }
-.hero-copy { animation: pizorra-copy-frame-in .95s cubic-bezier(.16, 1, .3, 1) .12s both; }
+.hero-copy { animation: pizoora-copy-frame-in .95s cubic-bezier(.16, 1, .3, 1) .12s both; }
 .hero-visual>img {
-  animation: pizorra-pizza-frame-in 1.65s cubic-bezier(.16, 1, .3, 1) both, pizorra-pizza-breathe 7s ease-in-out 1.7s infinite alternate;
+  animation: pizoora-pizza-frame-in 1.65s cubic-bezier(.16, 1, .3, 1) both, pizoora-pizza-breathe 7s ease-in-out 1.7s infinite alternate;
   will-change: transform, opacity, filter, scale;
 }
 .hero-stamp {
-  animation: pizorra-stamp-frame-in .85s cubic-bezier(.16, 1, .3, 1) .55s both, pizorra-stamp-float 4s ease-in-out 1.45s infinite alternate;
+  animation: pizoora-stamp-frame-in .85s cubic-bezier(.16, 1, .3, 1) .55s both, pizoora-stamp-float 4s ease-in-out 1.45s infinite alternate;
   will-change: transform, opacity, translate;
 }
-.hero-feature { animation: pizorra-copy-frame-in .8s cubic-bezier(.16, 1, .3, 1) .75s both; }
-.hero-bottom { animation: pizorra-copy-frame-in .8s cubic-bezier(.16, 1, .3, 1) .45s both; }
+.hero-feature { animation: pizoora-copy-frame-in .8s cubic-bezier(.16, 1, .3, 1) .75s both; }
+.hero-bottom { animation: pizoora-copy-frame-in .8s cubic-bezier(.16, 1, .3, 1) .45s both; }
 @media (max-width: 760px) {
   .hero-visual>img { animation-duration: 1.4s, 7s; }
 }

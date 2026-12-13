@@ -1,9 +1,9 @@
-# Pizorra Pizzaria — prévia do site
+# Pizoora Pizzaria — prévia do site
 
 **Versão:** `v0.2.0-preview`
 
 
-Prévia responsiva do site institucional da Pizorra Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
+Prévia responsiva do site institucional da Pizoora Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
 
 ## Recursos
 
