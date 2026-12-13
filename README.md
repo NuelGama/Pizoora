@@ -1,9 +1,9 @@
-# Maiver’s Pizzaria — prévia do site
+# Pisoda Pizzaria — prévia do site
 
 **Versão:** `v0.2.0-preview`
 
 
-Prévia responsiva do site institucional da Maiver’s Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
+Prévia responsiva do site institucional da Pisoda Pizzaria, em Saquarema, RJ. O projeto apresenta a marca, o cardápio, avaliações, localização e canais de pedido.
 
 ## Recursos
 
@@ -34,10 +34,9 @@ Acesse `http://localhost:8080`.
 3. Deixe o comando de build vazio e defina `.` como diretório de saída.
 4. Clique em **Deploy**.
 
-## Links oficiais
+## Links externos
 
-- [Cardápio online](https://menu.brendi.com.br/maivers-pizzaria-delivery)
-- [Instagram](https://www.instagram.com/maiverspizzaria/)
+Os links da empresa foram removidos desta versão anonimizada do portfólio.
 
 O carrinho é uma prévia funcional: ele prepara a mensagem do pedido no WhatsApp, onde a pizzaria confirma disponibilidade, entrega e valor final.
 
